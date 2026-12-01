@@ -1,0 +1,403 @@
+for d = 4:7
+    results{d} = check_npt_matlab2017b(d,20,2,5,2026);
+end
+d=4, k=7, sectors=1, b=-0.964216, c=8.043106
+
+Werner: trace=1; min rho=0.0499998661801; min PT=-6.69099649894e-07
+Input per sector=120; tested input vector dimension=14400 (all matched sectors).
+Map vs claimed state: max entry discrepancy 1.388e-17
+y=  1: mu-1=-1.110e-16, second=0.195347682, residual=2.318e-16
+y=  2: mu-1=+8.882e-16, second=0.656665951, residual=1.591e-16
+y=  3: mu-1=+2.220e-16, second=0.558376793, residual=3.527e-15
+y=  4: mu-1=+0.000e+00, second=0.518861856, residual=3.598e-15
+y=  5: mu-1=+0.000e+00, second=0.604688086, residual=3.407e-15
+y=  6: mu-1=+4.441e-16, second=0.639913238, residual=3.441e-15
+y=  7: mu-1=-8.882e-16, second=0.575906012, residual=3.314e-15
+y=  8: mu-1=+0.000e+00, second=0.580579375, residual=3.550e-15
+y=  9: mu-1=-6.661e-16, second=0.544391103, residual=3.825e-15
+y= 10: mu-1=+0.000e+00, second=0.554135310, residual=3.362e-15
+y= 11: mu-1=+0.000e+00, second=0.541955440, residual=3.436e-15
+y= 12: mu-1=-1.110e-16, second=0.585193981, residual=3.266e-15
+y= 13: mu-1=+0.000e+00, second=0.617048987, residual=3.412e-15
+y= 14: mu-1=+0.000e+00, second=0.671512362, residual=3.295e-15
+y= 15: mu-1=+4.441e-16, second=0.545180859, residual=3.472e-15
+y= 16: mu-1=+0.000e+00, second=0.582057704, residual=3.607e-15
+y= 17: mu-1=-6.661e-16, second=0.565703872, residual=3.656e-15
+y= 18: mu-1=+0.000e+00, second=0.482299880, residual=3.564e-15
+y= 19: mu-1=+4.441e-16, second=0.611811606, residual=3.383e-15
+y= 20: mu-1=-2.220e-16, second=0.589405913, residual=3.453e-15
+SR2 n=1, best found=+4.999949817560e-01 (5 restarts)
+SR2 n=2, best found=+3.749949817686e-01 (5 restarts)
+
+Canonical: trace=1; min rho=0.049999866178; min PT=-6.68764129685e-07
+Input per sector=120; tested input vector dimension=14400 (all matched sectors).
+Map vs claimed state: max entry discrepancy 1.388e-17
+y=  1: mu-1=+0.000e+00, second=0.195347683, residual=2.199e-16
+y=  2: mu-1=+8.882e-16, second=0.656665949, residual=1.318e-16
+y=  3: mu-1=+0.000e+00, second=0.642201136, residual=3.401e-15
+y=  4: mu-1=+4.441e-16, second=0.645278597, residual=3.655e-15
+y=  5: mu-1=-6.661e-16, second=0.548496983, residual=3.486e-15
+y=  6: mu-1=+0.000e+00, second=0.555848541, residual=3.413e-15
+y=  7: mu-1=-2.220e-16, second=0.458351146, residual=3.667e-15
+y=  8: mu-1=-2.220e-16, second=0.567162858, residual=3.311e-15
+y=  9: mu-1=+8.882e-16, second=0.500089251, residual=3.452e-15
+y= 10: mu-1=+0.000e+00, second=0.574833305, residual=3.675e-15
+y= 11: mu-1=-4.441e-16, second=0.643299889, residual=3.290e-15
+y= 12: mu-1=+0.000e+00, second=0.664411605, residual=3.649e-15
+y= 13: mu-1=-4.441e-16, second=0.633169990, residual=3.264e-15
+y= 14: mu-1=-2.220e-16, second=0.553865577, residual=3.394e-15
+y= 15: mu-1=+0.000e+00, second=0.492506184, residual=3.635e-15
+y= 16: mu-1=+0.000e+00, second=0.575213308, residual=3.346e-15
+y= 17: mu-1=+0.000e+00, second=0.644663446, residual=3.460e-15
+y= 18: mu-1=-2.220e-16, second=0.580544046, residual=3.486e-15
+y= 19: mu-1=+0.000e+00, second=0.506352300, residual=3.756e-15
+y= 20: mu-1=+2.220e-16, second=0.565375807, residual=3.566e-15
+SR2 n=1, best found=+4.999949843401e-01 (5 restarts)
+SR2 n=2, best found=+3.749949845144e-01 (5 restarts)
+
+BLOCK POSITIVE CONTROL: deliberately distillable maps (d=3,k=1).
+Input per sector=3; tested input vector dimension=18 (all matched sectors).
+y=  1: mu-1=+0.000e+00, second=0.008108533, residual=9.499e-17
+y=  2: mu-1=+0.000e+00, second=0.855450237, residual=6.008e-17
+y=  3: mu-1=+2.405e+01, second=15.431184307, residual=7.376e-16
+  WARNING: numerical violation of reversed block condition.
+y=  4: mu-1=+5.287e+01, second=43.755706060, residual=9.484e-16
+  WARNING: numerical violation of reversed block condition.
+y=  5: mu-1=+3.293e+01, second=25.351450598, residual=6.589e-16
+  WARNING: numerical violation of reversed block condition.
+y=  6: mu-1=+2.005e+01, second=16.758054879, residual=5.238e-16
+  WARNING: numerical violation of reversed block condition.
+y=  7: mu-1=+2.729e+01, second=16.646945449, residual=8.032e-16
+  WARNING: numerical violation of reversed block condition.
+y=  8: mu-1=+3.925e+01, second=29.446045782, residual=6.951e-16
+  WARNING: numerical violation of reversed block condition.
+y=  9: mu-1=+2.715e+01, second=20.333940075, residual=6.544e-16
+  WARNING: numerical violation of reversed block condition.
+y= 10: mu-1=+1.493e+01, second=9.489580154, residual=6.213e-16
+  WARNING: numerical violation of reversed block condition.
+y= 11: mu-1=+1.190e+01, second=8.944503879, residual=5.755e-16
+  WARNING: numerical violation of reversed block condition.
+y= 12: mu-1=+1.711e+01, second=13.014610697, residual=6.659e-16
+  WARNING: numerical violation of reversed block condition.
+y= 13: mu-1=+1.616e+01, second=8.030747316, residual=8.185e-16
+  WARNING: numerical violation of reversed block condition.
+y= 14: mu-1=+9.553e+00, second=7.560012360, residual=6.210e-16
+  WARNING: numerical violation of reversed block condition.
+y= 15: mu-1=+6.412e+01, second=32.983372558, residual=1.065e-15
+  WARNING: numerical violation of reversed block condition.
+y= 16: mu-1=+2.140e+00, second=2.267194057, residual=5.756e-16
+  WARNING: numerical violation of reversed block condition.
+y= 17: mu-1=+4.100e+01, second=28.021413683, residual=7.134e-16
+  WARNING: numerical violation of reversed block condition.
+y= 18: mu-1=+3.278e+01, second=21.722254311, residual=7.800e-16
+  WARNING: numerical violation of reversed block condition.
+y= 19: mu-1=+5.598e+01, second=39.680858641, residual=7.819e-16
+  WARNING: numerical violation of reversed block condition.
+y= 20: mu-1=+5.384e+01, second=33.731747972, residual=9.424e-16
+  WARNING: numerical violation of reversed block condition.
+
+SR2 POSITIVE CONTROL: d=3,p=1.9; n=1; exact value 1-2/1.9.
+SR2 n=1, best found=-5.263157894737e-02 (5 restarts)
+
+Positive SR2 search values are upper bounds on the true minimum, not certificates.
+Block test covers all z for each sampled y, not all y or tensor powers.
+d=5, k=2, sectors=1, b=-0.857142857143, c=2.65
+
+Werner: trace=1; min rho=0.0333107955826; min PT=-0.000135226504395
+Input per sector=15; tested input vector dimension=225 (all matched sectors).
+Map vs claimed state: max entry discrepancy 2.776e-17
+y=  1: mu-1=+0.000e+00, second=0.060910121, residual=1.569e-16
+y=  2: mu-1=-1.110e-16, second=0.570162382, residual=1.640e-16
+y=  3: mu-1=+4.441e-16, second=0.486938168, residual=6.280e-16
+y=  4: mu-1=-2.220e-16, second=0.426697898, residual=6.029e-16
+y=  5: mu-1=+0.000e+00, second=0.351860724, residual=6.387e-16
+y=  6: mu-1=+0.000e+00, second=0.357802777, residual=6.419e-16
+y=  7: mu-1=-6.661e-16, second=0.439918260, residual=6.305e-16
+y=  8: mu-1=-2.220e-16, second=0.448719229, residual=6.409e-16
+y=  9: mu-1=+2.220e-16, second=0.465101268, residual=6.164e-16
+y= 10: mu-1=-4.441e-16, second=0.456600706, residual=6.298e-16
+y= 11: mu-1=-8.882e-16, second=0.453923691, residual=6.743e-16
+y= 12: mu-1=-4.441e-16, second=0.482074342, residual=6.545e-16
+y= 13: mu-1=+0.000e+00, second=0.377996476, residual=6.697e-16
+y= 14: mu-1=-2.220e-16, second=0.345995204, residual=6.285e-16
+y= 15: mu-1=-2.220e-16, second=0.422842632, residual=6.385e-16
+y= 16: mu-1=+4.441e-16, second=0.468794559, residual=7.205e-16
+y= 17: mu-1=-2.220e-16, second=0.433960756, residual=6.425e-16
+y= 18: mu-1=-4.441e-16, second=0.436877511, residual=6.599e-16
+y= 19: mu-1=+0.000e+00, second=0.448932404, residual=5.980e-16
+y= 20: mu-1=+2.220e-16, second=0.435396152, residual=6.116e-16
+SR2 n=1, best found=+5.987020010817e-01 (5 restarts)
+SR2 n=2, best found=+4.785730435904e-01 (5 restarts)
+
+Canonical: trace=1; min rho=0.0333107922188; min PT=-0.000135051585966
+Input per sector=15; tested input vector dimension=225 (all matched sectors).
+Map vs claimed state: max entry discrepancy 2.082e-17
+y=  1: mu-1=+4.441e-16, second=0.060910720, residual=1.280e-16
+y=  2: mu-1=+2.220e-16, second=0.570121154, residual=8.842e-17
+y=  3: mu-1=+4.441e-16, second=0.507214048, residual=6.422e-16
+y=  4: mu-1=+2.220e-16, second=0.363235318, residual=6.263e-16
+y=  5: mu-1=+4.441e-16, second=0.438689081, residual=6.765e-16
+y=  6: mu-1=+4.441e-16, second=0.459212171, residual=6.518e-16
+y=  7: mu-1=+2.220e-16, second=0.438107276, residual=6.715e-16
+y=  8: mu-1=+2.220e-16, second=0.515541359, residual=6.343e-16
+y=  9: mu-1=-2.220e-16, second=0.399168644, residual=6.649e-16
+y= 10: mu-1=+0.000e+00, second=0.440484863, residual=6.558e-16
+y= 11: mu-1=+0.000e+00, second=0.531094613, residual=6.126e-16
+y= 12: mu-1=+0.000e+00, second=0.449150391, residual=6.537e-16
+y= 13: mu-1=-2.220e-16, second=0.424978319, residual=6.767e-16
+y= 14: mu-1=+6.661e-16, second=0.389645624, residual=6.602e-16
+y= 15: mu-1=+0.000e+00, second=0.395517090, residual=6.567e-16
+y= 16: mu-1=+0.000e+00, second=0.429194087, residual=6.319e-16
+y= 17: mu-1=+4.441e-16, second=0.459807917, residual=6.556e-16
+y= 18: mu-1=+6.661e-16, second=0.435607424, residual=6.893e-16
+y= 19: mu-1=+0.000e+00, second=0.348651926, residual=6.534e-16
+y= 20: mu-1=+0.000e+00, second=0.452254511, residual=6.494e-16
+SR2 n=1, best found=+5.987037195350e-01 (5 restarts)
+SR2 n=2, best found=+4.785750770813e-01 (5 restarts)
+
+BLOCK POSITIVE CONTROL: deliberately distillable maps (d=3,k=1).
+Input per sector=3; tested input vector dimension=18 (all matched sectors).
+y=  1: mu-1=+0.000e+00, second=0.008108533, residual=9.499e-17
+y=  2: mu-1=+0.000e+00, second=0.855450237, residual=6.008e-17
+y=  3: mu-1=+4.686e+01, second=36.868744456, residual=6.103e-16
+  WARNING: numerical violation of reversed block condition.
+y=  4: mu-1=+2.933e+01, second=23.049732792, residual=7.302e-16
+  WARNING: numerical violation of reversed block condition.
+y=  5: mu-1=+6.987e+00, second=6.032108316, residual=5.366e-16
+  WARNING: numerical violation of reversed block condition.
+y=  6: mu-1=+4.211e+01, second=29.359299482, residual=7.135e-16
+  WARNING: numerical violation of reversed block condition.
+y=  7: mu-1=+2.024e+01, second=17.550647969, residual=5.538e-16
+  WARNING: numerical violation of reversed block condition.
+y=  8: mu-1=+1.148e+01, second=8.719392354, residual=5.898e-16
+  WARNING: numerical violation of reversed block condition.
+y=  9: mu-1=+3.370e+01, second=28.092030299, residual=7.212e-16
+  WARNING: numerical violation of reversed block condition.
+y= 10: mu-1=+7.393e+00, second=6.932038168, residual=6.897e-16
+  WARNING: numerical violation of reversed block condition.
+y= 11: mu-1=+2.952e+01, second=20.914803113, residual=6.334e-16
+  WARNING: numerical violation of reversed block condition.
+y= 12: mu-1=+3.799e+01, second=21.795754093, residual=7.846e-16
+  WARNING: numerical violation of reversed block condition.
+y= 13: mu-1=+4.154e+01, second=30.720735958, residual=7.754e-16
+  WARNING: numerical violation of reversed block condition.
+y= 14: mu-1=+3.977e+01, second=32.022868498, residual=6.744e-16
+  WARNING: numerical violation of reversed block condition.
+y= 15: mu-1=+2.298e+01, second=12.987934759, residual=6.558e-16
+  WARNING: numerical violation of reversed block condition.
+y= 16: mu-1=+7.941e+01, second=50.350351049, residual=1.141e-15
+  WARNING: numerical violation of reversed block condition.
+y= 17: mu-1=+6.191e+01, second=32.839495912, residual=8.597e-16
+  WARNING: numerical violation of reversed block condition.
+y= 18: mu-1=+3.919e+01, second=37.113940593, residual=6.727e-16
+  WARNING: numerical violation of reversed block condition.
+y= 19: mu-1=+5.090e+01, second=39.788324809, residual=8.248e-16
+  WARNING: numerical violation of reversed block condition.
+y= 20: mu-1=+3.002e+01, second=21.095445724, residual=6.140e-16
+  WARNING: numerical violation of reversed block condition.
+
+SR2 POSITIVE CONTROL: d=3,p=1.9; n=1; exact value 1-2/1.9.
+SR2 n=1, best found=-5.263157894737e-02 (5 restarts)
+
+Positive SR2 search values are upper bounds on the true minimum, not certificates.
+Block test covers all z for each sampled y, not all y or tensor powers.
+d=6, k=2, sectors=1, b=-0.75, c=3.25
+
+Werner: trace=1; min rho=0.0237942023656; min PT=-0.00010725010725
+Input per sector=21; tested input vector dimension=441 (all matched sectors).
+Map vs claimed state: max entry discrepancy 8.674e-19
+y=  1: mu-1=-2.220e-16, second=0.053507255, residual=1.876e-16
+y=  2: mu-1=-2.220e-16, second=0.397682863, residual=1.147e-16
+y=  3: mu-1=-2.220e-16, second=0.358256853, residual=8.387e-16
+y=  4: mu-1=+4.441e-16, second=0.399096228, residual=8.600e-16
+y=  5: mu-1=-2.220e-16, second=0.387400287, residual=8.368e-16
+y=  6: mu-1=-4.441e-16, second=0.377437148, residual=8.494e-16
+y=  7: mu-1=-2.220e-16, second=0.351986880, residual=8.408e-16
+y=  8: mu-1=+0.000e+00, second=0.395888803, residual=8.519e-16
+y=  9: mu-1=-2.220e-16, second=0.376936473, residual=7.875e-16
+y= 10: mu-1=+2.220e-16, second=0.342820774, residual=8.235e-16
+y= 11: mu-1=+0.000e+00, second=0.419516948, residual=8.434e-16
+y= 12: mu-1=+0.000e+00, second=0.345047674, residual=8.920e-16
+y= 13: mu-1=+0.000e+00, second=0.341279120, residual=8.474e-16
+y= 14: mu-1=+6.661e-16, second=0.316178752, residual=8.235e-16
+y= 15: mu-1=+0.000e+00, second=0.356438781, residual=8.345e-16
+y= 16: mu-1=+2.220e-16, second=0.314488381, residual=8.539e-16
+y= 17: mu-1=-2.220e-16, second=0.359244797, residual=8.494e-16
+y= 18: mu-1=-2.220e-16, second=0.310979016, residual=8.304e-16
+y= 19: mu-1=+0.000e+00, second=0.265941418, residual=8.791e-16
+y= 20: mu-1=+0.000e+00, second=0.375365151, residual=8.370e-16
+SR2 n=1, best found=+6.654155495979e-01 (5 restarts)
+SR2 n=2, best found=+5.540967016222e-01 (5 restarts)
+
+Canonical: trace=0.9999999999999994; min rho=0.0237941993305; min PT=-0.000107143878775
+Input per sector=21; tested input vector dimension=441 (all matched sectors).
+Map vs claimed state: max entry discrepancy 2.082e-17
+y=  1: mu-1=-3.331e-16, second=0.053507829, residual=1.413e-16
+y=  2: mu-1=-1.110e-16, second=0.397684410, residual=7.836e-17
+y=  3: mu-1=+2.220e-16, second=0.361324466, residual=8.247e-16
+y=  4: mu-1=-8.882e-16, second=0.340675401, residual=8.448e-16
+y=  5: mu-1=+2.220e-16, second=0.272344321, residual=8.910e-16
+y=  6: mu-1=+0.000e+00, second=0.336225139, residual=8.497e-16
+y=  7: mu-1=+0.000e+00, second=0.416176319, residual=8.380e-16
+y=  8: mu-1=-2.220e-16, second=0.352308926, residual=8.171e-16
+y=  9: mu-1=+0.000e+00, second=0.405765035, residual=8.816e-16
+y= 10: mu-1=+0.000e+00, second=0.329825811, residual=8.513e-16
+y= 11: mu-1=-4.441e-16, second=0.326976920, residual=8.415e-16
+y= 12: mu-1=-4.441e-16, second=0.353022133, residual=8.542e-16
+y= 13: mu-1=-2.220e-16, second=0.353503210, residual=8.704e-16
+y= 14: mu-1=+0.000e+00, second=0.355766710, residual=8.470e-16
+y= 15: mu-1=+2.220e-16, second=0.344849067, residual=8.449e-16
+y= 16: mu-1=-4.441e-16, second=0.440911531, residual=8.705e-16
+y= 17: mu-1=+0.000e+00, second=0.314583424, residual=8.651e-16
+y= 18: mu-1=+4.441e-16, second=0.424350424, residual=8.514e-16
+y= 19: mu-1=-6.661e-16, second=0.384478523, residual=8.634e-16
+y= 20: mu-1=-2.220e-16, second=0.423950365, residual=8.549e-16
+SR2 n=1, best found=+6.654168657077e-01 (5 restarts)
+SR2 n=2, best found=+5.540983134611e-01 (5 restarts)
+
+BLOCK POSITIVE CONTROL: deliberately distillable maps (d=3,k=1).
+Input per sector=3; tested input vector dimension=18 (all matched sectors).
+y=  1: mu-1=+0.000e+00, second=0.008108533, residual=9.499e-17
+y=  2: mu-1=+0.000e+00, second=0.855450237, residual=6.008e-17
+y=  3: mu-1=+3.561e+01, second=33.616778895, residual=6.206e-16
+  WARNING: numerical violation of reversed block condition.
+y=  4: mu-1=+1.320e+01, second=11.454725225, residual=6.345e-16
+  WARNING: numerical violation of reversed block condition.
+y=  5: mu-1=+3.215e+01, second=28.253964812, residual=7.336e-16
+  WARNING: numerical violation of reversed block condition.
+y=  6: mu-1=+2.888e+01, second=22.310519330, residual=8.588e-16
+  WARNING: numerical violation of reversed block condition.
+y=  7: mu-1=+1.205e+01, second=8.338597439, residual=7.272e-16
+  WARNING: numerical violation of reversed block condition.
+y=  8: mu-1=+2.372e+01, second=19.497593454, residual=5.983e-16
+  WARNING: numerical violation of reversed block condition.
+y=  9: mu-1=+3.648e+01, second=34.410844212, residual=6.472e-16
+  WARNING: numerical violation of reversed block condition.
+y= 10: mu-1=+1.258e+01, second=10.635331187, residual=6.730e-16
+  WARNING: numerical violation of reversed block condition.
+y= 11: mu-1=+3.389e+01, second=22.633343884, residual=6.833e-16
+  WARNING: numerical violation of reversed block condition.
+y= 12: mu-1=+5.061e+01, second=39.013880988, residual=6.619e-16
+  WARNING: numerical violation of reversed block condition.
+y= 13: mu-1=+4.203e+01, second=38.947051470, residual=6.568e-16
+  WARNING: numerical violation of reversed block condition.
+y= 14: mu-1=+2.052e+01, second=18.798032331, residual=4.855e-16
+  WARNING: numerical violation of reversed block condition.
+y= 15: mu-1=+5.361e+01, second=42.825448163, residual=1.240e-15
+  WARNING: numerical violation of reversed block condition.
+y= 16: mu-1=+4.198e+01, second=36.815873099, residual=6.308e-16
+  WARNING: numerical violation of reversed block condition.
+y= 17: mu-1=+3.110e+01, second=26.118587736, residual=7.538e-16
+  WARNING: numerical violation of reversed block condition.
+y= 18: mu-1=+6.162e+01, second=35.667385109, residual=9.037e-16
+  WARNING: numerical violation of reversed block condition.
+y= 19: mu-1=+3.970e+01, second=25.080944843, residual=6.824e-16
+  WARNING: numerical violation of reversed block condition.
+y= 20: mu-1=+2.294e+01, second=17.363724445, residual=7.064e-16
+  WARNING: numerical violation of reversed block condition.
+
+SR2 POSITIVE CONTROL: d=3,p=1.9; n=1; exact value 1-2/1.9.
+SR2 n=1, best found=-5.263157894737e-02 (5 restarts)
+
+Positive SR2 search values are upper bounds on the true minimum, not certificates.
+Block test covers all z for each sampled y, not all y or tensor powers.
+d=7, k=1, sectors=2, b=-0.62, c=1.92
+
+Werner: trace=0.9999999999999996; min rho=0.0178468508451; min PT=-8.23360959436e-05
+Input per sector=7; tested input vector dimension=98 (all matched sectors).
+Map vs claimed state: max entry discrepancy 1.388e-17
+y=  1: mu-1=+2.220e-16, second=0.020222792, residual=9.839e-17
+y=  2: mu-1=-2.220e-16, second=0.252529448, residual=7.622e-17
+y=  3: mu-1=-2.220e-16, second=0.401342607, residual=5.273e-16
+y=  4: mu-1=+0.000e+00, second=0.319286554, residual=5.288e-16
+y=  5: mu-1=+2.220e-16, second=0.210397626, residual=4.923e-16
+y=  6: mu-1=-8.882e-16, second=0.282798583, residual=5.775e-16
+y=  7: mu-1=+4.441e-16, second=0.166048713, residual=5.617e-16
+y=  8: mu-1=+0.000e+00, second=0.430781237, residual=5.801e-16
+y=  9: mu-1=+8.882e-16, second=0.289878823, residual=5.537e-16
+y= 10: mu-1=-2.220e-16, second=0.258490869, residual=5.241e-16
+y= 11: mu-1=+6.661e-16, second=0.278950718, residual=5.491e-16
+y= 12: mu-1=+0.000e+00, second=0.357645150, residual=5.928e-16
+y= 13: mu-1=-6.661e-16, second=0.333720718, residual=5.860e-16
+y= 14: mu-1=+0.000e+00, second=0.308911991, residual=5.623e-16
+y= 15: mu-1=+0.000e+00, second=0.392327725, residual=5.123e-16
+y= 16: mu-1=+0.000e+00, second=0.317934506, residual=5.041e-16
+y= 17: mu-1=+0.000e+00, second=0.299376597, residual=5.573e-16
+y= 18: mu-1=+0.000e+00, second=0.278660981, residual=5.083e-16
+y= 19: mu-1=-2.220e-16, second=0.282800651, residual=5.732e-16
+y= 20: mu-1=+0.000e+00, second=0.314433613, residual=5.074e-16
+SR2 n=1, best found=+7.131566265060e-01 (5 restarts)
+SR2 n=2, best found=+6.108745002177e-01 (5 restarts)
+
+Canonical: trace=1; min rho=0.0178468479745; min PT=-8.22626677979e-05
+Input per sector=7; tested input vector dimension=98 (all matched sectors).
+Map vs claimed state: max entry discrepancy 1.735e-17
+y=  1: mu-1=-3.331e-16, second=0.020223324, residual=1.064e-16
+y=  2: mu-1=+0.000e+00, second=0.252529722, residual=9.839e-17
+y=  3: mu-1=-2.220e-16, second=0.332405477, residual=5.726e-16
+y=  4: mu-1=+0.000e+00, second=0.210495193, residual=5.222e-16
+y=  5: mu-1=-2.220e-16, second=0.260520811, residual=5.957e-16
+y=  6: mu-1=+4.441e-16, second=0.264575196, residual=5.537e-16
+y=  7: mu-1=-4.441e-16, second=0.304593132, residual=5.382e-16
+y=  8: mu-1=-2.220e-16, second=0.178634493, residual=5.873e-16
+y=  9: mu-1=-1.110e-15, second=0.268888893, residual=5.199e-16
+y= 10: mu-1=-6.661e-16, second=0.326618736, residual=5.162e-16
+y= 11: mu-1=+4.441e-16, second=0.336154636, residual=5.274e-16
+y= 12: mu-1=-6.661e-16, second=0.294875457, residual=5.508e-16
+y= 13: mu-1=-2.220e-16, second=0.279114353, residual=5.728e-16
+y= 14: mu-1=-4.441e-16, second=0.363200787, residual=5.283e-16
+y= 15: mu-1=-4.441e-16, second=0.407737669, residual=6.044e-16
+y= 16: mu-1=-2.220e-16, second=0.251897940, residual=5.567e-16
+y= 17: mu-1=-6.661e-16, second=0.306869456, residual=5.148e-16
+y= 18: mu-1=+4.441e-16, second=0.364822564, residual=5.344e-16
+y= 19: mu-1=+0.000e+00, second=0.377599479, residual=5.784e-16
+y= 20: mu-1=-2.220e-16, second=0.312206060, residual=5.708e-16
+SR2 n=1, best found=+7.131577924506e-01 (5 restarts)
+SR2 n=2, best found=+6.108759337561e-01 (5 restarts)
+
+BLOCK POSITIVE CONTROL: deliberately distillable maps (d=3,k=1).
+Input per sector=3; tested input vector dimension=18 (all matched sectors).
+y=  1: mu-1=+0.000e+00, second=0.008108533, residual=9.499e-17
+y=  2: mu-1=+0.000e+00, second=0.855450237, residual=6.008e-17
+y=  3: mu-1=+4.330e+01, second=33.107107119, residual=7.234e-16
+  WARNING: numerical violation of reversed block condition.
+y=  4: mu-1=+2.412e+01, second=23.347457216, residual=5.030e-16
+  WARNING: numerical violation of reversed block condition.
+y=  5: mu-1=+3.121e+01, second=27.019324093, residual=5.893e-16
+  WARNING: numerical violation of reversed block condition.
+y=  6: mu-1=+5.226e+01, second=28.207082787, residual=7.882e-16
+  WARNING: numerical violation of reversed block condition.
+y=  7: mu-1=+4.700e+01, second=22.592213146, residual=1.291e-15
+  WARNING: numerical violation of reversed block condition.
+y=  8: mu-1=+4.348e+01, second=14.048267954, residual=7.173e-16
+  WARNING: numerical violation of reversed block condition.
+y=  9: mu-1=+3.458e+01, second=20.582530549, residual=9.174e-16
+  WARNING: numerical violation of reversed block condition.
+y= 10: mu-1=+3.669e+01, second=25.204573817, residual=7.102e-16
+  WARNING: numerical violation of reversed block condition.
+y= 11: mu-1=+7.143e+01, second=41.123579716, residual=1.455e-15
+  WARNING: numerical violation of reversed block condition.
+y= 12: mu-1=+1.176e+01, second=11.499764238, residual=9.460e-16
+  WARNING: numerical violation of reversed block condition.
+y= 13: mu-1=+4.461e+01, second=26.298229089, residual=9.076e-16
+  WARNING: numerical violation of reversed block condition.
+y= 14: mu-1=+2.387e+01, second=22.605363602, residual=8.887e-16
+  WARNING: numerical violation of reversed block condition.
+y= 15: mu-1=+2.383e+01, second=19.789716373, residual=7.325e-16
+  WARNING: numerical violation of reversed block condition.
+y= 16: mu-1=+1.501e+01, second=13.026700343, residual=6.268e-16
+  WARNING: numerical violation of reversed block condition.
+y= 17: mu-1=+2.766e+01, second=13.979772420, residual=7.170e-16
+  WARNING: numerical violation of reversed block condition.
+y= 18: mu-1=+1.566e+01, second=9.238576056, residual=8.227e-16
+  WARNING: numerical violation of reversed block condition.
+y= 19: mu-1=+2.965e+01, second=20.710294474, residual=8.225e-16
+  WARNING: numerical violation of reversed block condition.
+y= 20: mu-1=+2.453e+01, second=17.782024934, residual=5.352e-16
+  WARNING: numerical violation of reversed block condition.
+
+SR2 POSITIVE CONTROL: d=3,p=1.9; n=1; exact value 1-2/1.9.
+SR2 n=1, best found=-5.263157894737e-02 (5 restarts)
+
+Positive SR2 search values are upper bounds on the true minimum, not certificates.
+Block test covers all z for each sampled y, not all y or tensor powers.
