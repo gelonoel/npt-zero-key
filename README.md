@@ -5,7 +5,7 @@ Hon Hai (Foxconn) Research Institute, Taiwan
 
 ## About this repository
 
-This repository contains our working note dated November 29, 2026 (v4.3), together with the accompanying verification codes and certificate data.
+This repository contains our working note dated November 29, 2026 (note_v5), together with the accompanying verification codes and certificate data.
 
 The note documents our extensions of the method introduced by Islam Faisal in [arXiv:2611.34921v1](https://arxiv.org/abs/2611.34921v1), including constructions in local dimensions three through seven and the connection to zero distillable secret key.
 
