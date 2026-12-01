@@ -13,7 +13,7 @@ The materials are retained as documentation of our original results and are inte
 
 ## Contents
 
-- `note_v5.pdf`: Working note (v4.3).
+- `note_v5.pdf`: Working note.
 - `note_v5.tex`: LaTeX source of the working note.
 - `streamlined_verification/`: Verification scripts and rational certificate data.
 - Additional verification archives and arithmetic checks.
